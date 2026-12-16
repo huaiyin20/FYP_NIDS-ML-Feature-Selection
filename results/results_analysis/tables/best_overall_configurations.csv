@@ -1,0 +1,21 @@
+Dataset,Metric,Algorithm,Feature Setting,Features,Best Value,Unit
+CICIDS2017,Accuracy,XGBoost,Baseline,65,99.86266598661192,%
+CICIDS2017,Precision,Random Forest,RF Importance,33,99.79237358517427,%
+CICIDS2017,Recall,XGBoost,Baseline,65,99.49534755143571,%
+CICIDS2017,F1-score,XGBoost,Baseline,65,99.59258648705932,%
+CICIDS2017,False Positive Rate,Random Forest,RF Importance,33,0.04177887278213,%
+CICIDS2017,Training Time (s),KNN,RF Importance,33,0.0057380999999736,s
+CICIDS2017,Detection Time (ms/sample),Decision Tree,RF Importance,33,0.0001635543577409,ms/sample
+UNSW-NB15,Accuracy,Random Forest,Chi-square,100,99.12040482214616,%
+UNSW-NB15,Accuracy,Random Forest,RF Importance,100,99.12040482214616,%
+UNSW-NB15,Precision,XGBoost,Baseline,200,89.98396365094213,%
+UNSW-NB15,Precision,XGBoost,Chi-square,100,89.98396365094213,%
+UNSW-NB15,Precision,XGBoost,RF Importance,100,89.98396365094213,%
+UNSW-NB15,Recall,SVM,Baseline,200,87.76664096633256,%
+UNSW-NB15,F1-score,Random Forest,Chi-square,100,88.43896713615024,%
+UNSW-NB15,F1-score,Random Forest,RF Importance,100,88.43896713615024,%
+UNSW-NB15,False Positive Rate,XGBoost,Baseline,200,0.3867628542531,%
+UNSW-NB15,False Positive Rate,XGBoost,Chi-square,100,0.3867628542531,%
+UNSW-NB15,False Positive Rate,XGBoost,RF Importance,100,0.3867628542531,%
+UNSW-NB15,Training Time (s),KNN,Baseline,200,0.0053467999998702,s
+UNSW-NB15,Detection Time (ms/sample),Decision Tree,Baseline,200,0.0001390487175673,ms/sample

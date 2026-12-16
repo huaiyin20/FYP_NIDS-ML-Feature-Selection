@@ -1,0 +1,3 @@
+Dataset,Total Configurations,Algorithms,Feature Settings,Baseline Features,Selected Features,Feature Reduction (%),Best Baseline F1 (%),Best Overall F1 (%),Lowest Overall FPR (%),Fastest Training Time (s),Fastest Detection Time (ms/sample),F1 Improved Configurations,FPR Reduced Configurations,Training Time Reduced Configurations,Detection Time Reduced Configurations,Pareto-optimal Configurations
+CICIDS2017,20,5,4,65,33,49.23076923076925,99.59258648705932,99.59258648705932,0.04177887278213,0.0057380999999736,0.0001635543577409,3,6,15,14,12
+UNSW-NB15,20,5,4,200,100,50.0,88.36133906473883,88.43896713615024,0.3867628542531,0.0053467999998702,0.0001390487175673,4,5,7,10,13

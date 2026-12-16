@@ -1,0 +1,8 @@
+{
+    "random_state": 42,
+    "training_sample_size": 50000,
+    "keep_ratio": 0.5,
+    "rfe_step": 0.1,
+    "rf_n_estimators": 100,
+    "n_jobs": 1
+}

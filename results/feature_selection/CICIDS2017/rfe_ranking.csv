@@ -1,0 +1,66 @@
+Feature Index,Feature Name,RFE Rank,Selected
+0,Destination Port,1,True
+1,Flow Duration,1,True
+2,Total Fwd Packets,1,True
+3,Total Backward Packets,3,False
+4,Total Length of Fwd Packets,1,True
+5,Total Length of Bwd Packets,7,False
+6,Fwd Packet Length Max,6,False
+7,Fwd Packet Length Min,3,False
+8,Fwd Packet Length Mean,5,False
+9,Fwd Packet Length Std,1,True
+10,Bwd Packet Length Max,6,False
+11,Bwd Packet Length Min,7,False
+12,Bwd Packet Length Mean,1,True
+13,Bwd Packet Length Std,1,True
+14,Flow Bytes/s,3,False
+15,Flow Packets/s,2,False
+16,Flow IAT Mean,1,True
+17,Flow IAT Std,1,True
+18,Flow IAT Max,1,True
+19,Flow IAT Min,1,True
+20,Fwd IAT Total,4,False
+21,Fwd IAT Mean,1,True
+22,Fwd IAT Std,1,True
+23,Fwd IAT Max,3,False
+24,Fwd IAT Min,1,True
+25,Bwd IAT Total,7,False
+26,Bwd IAT Mean,5,False
+27,Bwd IAT Std,1,True
+28,Bwd IAT Max,7,False
+29,Bwd IAT Min,7,False
+30,Fwd PSH Flags,7,False
+31,Fwd URG Flags,6,False
+32,Fwd Header Length,1,True
+33,Bwd Header Length,1,True
+34,Fwd Packets/s,1,True
+35,Bwd Packets/s,1,True
+36,Min Packet Length,1,True
+37,Max Packet Length,1,True
+38,Packet Length Mean,1,True
+39,Packet Length Std,4,False
+40,Packet Length Variance,6,False
+41,FIN Flag Count,6,False
+42,RST Flag Count,6,False
+43,PSH Flag Count,1,True
+44,ACK Flag Count,5,False
+45,URG Flag Count,1,True
+46,ECE Flag Count,5,False
+47,Down/Up Ratio,4,False
+48,Average Packet Size,1,True
+49,Avg Fwd Segment Size,5,False
+50,Avg Bwd Segment Size,1,True
+51,Subflow Fwd Bytes,1,True
+52,Subflow Bwd Bytes,2,False
+53,Init_Win_bytes_forward,1,True
+54,Init_Win_bytes_backward,1,True
+55,act_data_pkt_fwd,5,False
+56,min_seg_size_forward,4,False
+57,Active Mean,3,False
+58,Active Std,1,True
+59,Active Max,1,True
+60,Active Min,4,False
+61,Idle Mean,4,False
+62,Idle Std,1,True
+63,Idle Max,3,False
+64,Idle Min,1,True

@@ -1,0 +1,96 @@
+Algorithm,Parameter,Value
+Decision Tree,ccp_alpha,0.0
+Decision Tree,class_weight,None
+Decision Tree,criterion,gini
+Decision Tree,max_depth,None
+Decision Tree,max_features,None
+Decision Tree,max_leaf_nodes,None
+Decision Tree,min_impurity_decrease,0.0
+Decision Tree,min_samples_leaf,1
+Decision Tree,min_samples_split,2
+Decision Tree,min_weight_fraction_leaf,0.0
+Decision Tree,monotonic_cst,None
+Decision Tree,random_state,42
+Decision Tree,splitter,best
+Random Forest,bootstrap,True
+Random Forest,ccp_alpha,0.0
+Random Forest,class_weight,None
+Random Forest,criterion,gini
+Random Forest,max_depth,None
+Random Forest,max_features,sqrt
+Random Forest,max_leaf_nodes,None
+Random Forest,max_samples,None
+Random Forest,min_impurity_decrease,0.0
+Random Forest,min_samples_leaf,1
+Random Forest,min_samples_split,2
+Random Forest,min_weight_fraction_leaf,0.0
+Random Forest,monotonic_cst,None
+Random Forest,n_estimators,100
+Random Forest,n_jobs,1
+Random Forest,oob_score,False
+Random Forest,random_state,42
+Random Forest,verbose,0
+Random Forest,warm_start,False
+XGBoost,objective,binary:logistic
+XGBoost,base_score,None
+XGBoost,booster,None
+XGBoost,callbacks,None
+XGBoost,colsample_bylevel,None
+XGBoost,colsample_bynode,None
+XGBoost,colsample_bytree,None
+XGBoost,device,None
+XGBoost,early_stopping_rounds,None
+XGBoost,enable_categorical,True
+XGBoost,eval_metric,logloss
+XGBoost,feature_types,None
+XGBoost,feature_weights,None
+XGBoost,gamma,None
+XGBoost,grow_policy,None
+XGBoost,importance_type,None
+XGBoost,interaction_constraints,None
+XGBoost,learning_rate,0.1
+XGBoost,max_bin,None
+XGBoost,max_cat_threshold,None
+XGBoost,max_cat_to_onehot,None
+XGBoost,max_delta_step,None
+XGBoost,max_depth,6
+XGBoost,max_leaves,None
+XGBoost,min_child_weight,None
+XGBoost,missing,nan
+XGBoost,monotone_constraints,None
+XGBoost,multi_strategy,None
+XGBoost,n_estimators,100
+XGBoost,n_jobs,1
+XGBoost,num_parallel_tree,None
+XGBoost,random_state,42
+XGBoost,reg_alpha,None
+XGBoost,reg_lambda,None
+XGBoost,sampling_method,None
+XGBoost,scale_pos_weight,None
+XGBoost,subsample,None
+XGBoost,tree_method,hist
+XGBoost,validate_parameters,None
+XGBoost,verbosity,0
+SVM,C,1.0
+SVM,break_ties,False
+SVM,cache_size,200
+SVM,class_weight,None
+SVM,coef0,0.0
+SVM,decision_function_shape,ovr
+SVM,degree,3
+SVM,gamma,scale
+SVM,kernel,rbf
+SVM,max_iter,-1
+SVM,probability,False
+SVM,random_state,42
+SVM,shrinking,True
+SVM,tol,0.001
+SVM,verbose,False
+KNN,algorithm,brute
+KNN,leaf_size,30
+KNN,metric,euclidean
+KNN,metric_params,None
+KNN,n_jobs,1
+KNN,n_neighbors,5
+KNN,p,2
+KNN,weights,uniform
